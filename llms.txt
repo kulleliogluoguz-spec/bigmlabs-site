@@ -7,7 +7,7 @@
 - Company: BigM (legal entity BIGM INNOVATIVE SOLUTIONS - FZCO, Dubai, United Arab Emirates). Founded January 2026.
 - Co-founders: Oguz Kullelioglu (commercial) and Umur Tuner (product and engineering).
 - Product 1, AI CRM team: AI agents plan, build and check every CRM campaign. Drafts land in the CRM platform the team already uses. Works with Braze today. Nothing is sent without a person on the customer's team saying yes.
-- Result: teams go from a couple of campaigns a month to one a week.
+- Built to take a team from two campaigns a month to one a week.
 - In use: a global FMCG brand's CRM team runs on it today. Built to run 200 brands from one platform. BigM does not name clients without their permission.
 - Product 2, AI assistant: answers customers on phone, WhatsApp, web chat and email, says only what the company approved, books the appointment, sends the confirmation and hands over to a person when one is needed.
 - Who it is for: Heads of CRM, lifecycle, retention, loyalty and marketing automation at multi-brand consumer companies (FMCG, retail, luxury, banking).
@@ -25,6 +25,13 @@
 - [Pilot](https://bigmlabs.com/pilot/): the 30 day pilot, step by step
 - [Film](https://bigmlabs.com/film/): a 45 second recorded run of the AI CRM team
 - [About](https://bigmlabs.com/about/): the co-founders and the company
+- [AI assistant](https://bigmlabs.com/ai-assistant/): the second product, an AI assistant that answers a company's customers on phone, WhatsApp, web chat and email
+- [Braze's own AI or an AI CRM team](https://bigmlabs.com/compare/braze-ai-vs-ai-crm-team/): what the AI built into Braze does, what an AI CRM team adds, and when the built-in AI is enough, with links to Braze's documentation
+- [What is agentic CRM?](https://bigmlabs.com/glossary/agentic-crm/): a plain definition, how it differs from marketing automation, and a short glossary
+- [Blog](https://bigmlabs.com/blog/): working notes for CRM teams, with templates, checklists and plain explainers
+- [Salesforce to buy Braze](https://bigmlabs.com/blog/salesforce-braze-acquisition/): what changes for a CRM team's week and what does not, with the dates and the sources
+- [The CRM campaign brief template we would use](https://bigmlabs.com/blog/crm-campaign-brief-template/): ten fields on one page, and when a brief is not ready
+- [A pre-launch checklist for a Braze Canvas](https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/): twelve checks in the order to do them, from Braze's documentation
 
 ## Contact
 

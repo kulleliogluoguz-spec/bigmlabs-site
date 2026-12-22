@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Braze Canvas Pre-Launch Checklist: 12 Ordered Checks | BigM</title>
+<meta name="description" content="Twelve checks before you launch a Braze Canvas, in order: first what cannot be changed after launch, then audience, content and journey logic.">
+<link rel="canonical" href="https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BigM">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/">
+<meta property="og:title" content="Braze Canvas Pre-Launch Checklist: 12 Ordered Checks">
+<meta property="og:description" content="Twelve checks before you launch a Braze Canvas, in order: first what cannot be changed after launch, then audience, content and journey logic.">
+<meta property="og:image" content="https://bigmlabs.com/assets/og-blog-braze-canvas-pre-launch-checklist.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Braze Canvas Pre-Launch Checklist: 12 Ordered Checks">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Braze Canvas Pre-Launch Checklist: 12 Ordered Checks">
+<meta name="twitter:description" content="Twelve checks before you launch a Braze Canvas, in order: first what cannot be changed after launch, then audience, content and journey logic.">
+<meta name="twitter:image" content="https://bigmlabs.com/assets/og-blog-braze-canvas-pre-launch-checklist.jpg">
+<meta name="theme-color" content="#12131A">
+<link rel="icon" href="../../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../../assets/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preload" href="../../assets/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Poppins";src:url(../../assets/poppins-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../../assets/poppins-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../../assets/poppins-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../../assets/poppins-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../../assets/poppins-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--ink:#12131a;--body:#33353f;--mute:#585b67;--acc:#1b4dff;--acc-d:#0f37cf;--grey:#ededee;--soft:#f7f7f8;--line:#d9dadf;--wrap:1120px;--gut:22px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--body);font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+.wrap{width:min(var(--wrap),100% - 2*var(--gut));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{color:var(--ink);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.caps{text-transform:uppercase}
+.acc{color:var(--acc)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 44px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;font-size:17px;letter-spacing:.01em;text-transform:uppercase;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:var(--acc-d);transform:translateY(-1px)}
+.btn.sm{min-height:46px;padding:0 26px;font-size:15px;text-transform:none;font-weight:600}
+.btn.inv{background:#fff;color:var(--acc)}
+.btn.inv:hover{background:#eef1ff}
+
+/* announcement + nav */
+.bar{background:var(--acc);color:#fff;text-align:center;font-size:15px;font-weight:600;padding:12px var(--gut)}
+.bar a{text-decoration:none}
+.bar b{display:inline-block;background:#fff;color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:2px 9px;margin-right:8px;vertical-align:2px}
+.bar span{font-weight:400;opacity:.95}
+.nav{background:var(--ink);position:sticky;top:0;z-index:40}
+.nav .wrap{height:76px;display:flex;align-items:center;gap:36px}
+.nav .logo img{height:26px;width:auto}
+.nav nav{display:flex;gap:30px;margin-left:auto}
+.nav nav a{color:#fff;font-size:15px;font-weight:500;text-decoration:none}
+.nav nav a:hover{color:#b8c6ff}
+
+/* hero */
+.hero{background:var(--grey);position:relative;overflow:hidden}
+.hero .in{position:relative;z-index:2;text-align:center;padding:104px 0 96px;max-width:660px;margin-inline:auto}
+.hero h1{font-size:clamp(36px,4.9vw,62px);text-transform:uppercase;line-height:1.06;letter-spacing:-.025em}
+.hero p{font-size:clamp(17px,1.6vw,21px);line-height:1.5;color:var(--ink);margin:24px auto 34px;max-width:26em}
+.hero p b{font-weight:600}
+.hero .scr{position:absolute;top:96px;left:calc(50% - 700px);width:320px;height:420px;z-index:1;border:5px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--ink);box-shadow:0 24px 40px rgba(0,0,0,.2);transform:rotate(-2deg)}
+.hero .scr img{width:100%;height:100%;object-fit:cover;object-position:38% 50%}
+.hero .dev{position:absolute;top:64px;right:calc(50% - 690px);height:580px;width:auto;z-index:1;filter:drop-shadow(0 24px 40px rgba(0,0,0,.2))}
+.hero small{display:block;margin-top:18px;font-size:14px;color:var(--mute)}
+
+/* stats + proof strip */
+.stats{padding:56px 0 0}
+.stats ul.n{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.stats ul.n li{border-left:3px solid var(--acc);padding:2px 0 2px 20px}
+.stats b{display:block;font-size:clamp(32px,3.6vw,48px);font-weight:800;color:var(--ink);line-height:1;letter-spacing:-.03em}
+.stats ul.n span{display:block;margin-top:10px;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);line-height:1.45}
+.proof{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 40px;margin-top:48px;padding:22px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600;color:var(--ink)}
+.proof li{position:relative;padding-left:30px}
+.proof li::before,.ticks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.4l3 3 6-6.6' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+
+/* film card */
+.band{background:linear-gradient(#fff,var(--soft) 38%);padding:40px 0 96px}
+.card{background:#fff;border-radius:12px;box-shadow:0 14px 50px rgba(18,19,26,.12);display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;padding:28px 44px 28px 28px}
+.film{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#0b0b0c}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film #filmVid{display:none}
+.film.playing #filmVid{display:block}
+.film.playing #filmLoop,.film.playing button{display:none}
+.film button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.45));cursor:pointer;display:grid;place-items:center}
+.film button span{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--acc);color:#fff;box-shadow:0 10px 30px rgba(27,77,255,.45);transition:transform .2s}
+.film button:hover span{transform:scale(1.06)}
+.tag{display:inline-block;background:var(--acc);color:#fff;font-size:12px;font-weight:700;border-radius:3px;padding:3px 9px;letter-spacing:.02em}
+.tag.k{background:var(--ink)}
+.card h2{font-size:clamp(24px,2.6vw,34px);text-transform:uppercase;margin:14px 0 12px}
+.card p{margin-bottom:26px}
+
+/* section */
+.sec{padding:104px 0}
+.sec.soft{background:var(--soft)}
+.sec.cream{background:#f4f1ea}
+.hd{text-align:center;max-width:780px;margin:0 auto 60px}
+.hd h2{font-size:clamp(28px,3.6vw,46px);text-transform:uppercase}
+.hd p{margin-top:14px;font-size:19px;color:var(--ink)}
+.hd::after{content:"";display:block;height:1px;background:var(--line);margin:36px auto 0;max-width:560px}
+
+/* two products */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.prod{text-align:center}
+.prod h3{font-size:24px;text-transform:uppercase;margin:12px 0 20px}
+.prod figure{border-radius:12px;overflow:hidden;background:#0b0b0c;aspect-ratio:16/10;box-shadow:0 14px 44px rgba(18,19,26,.14)}
+.prod figure img{width:100%;height:100%;object-fit:cover}
+.prod figure.lt{background:#eef0f3}
+.prod figure.lt img{object-position:0 0}
+.prod ul{text-align:left;margin:28px auto 28px;max-width:26em}
+.ticks li{position:relative;padding:0 0 0 34px;margin-bottom:12px;line-height:1.5}
+.note{text-align:center;font-size:13px;color:var(--mute);margin-top:44px}
+
+/* problem */
+.prob{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.prob figure{border-radius:12px;overflow:hidden;box-shadow:0 14px 44px rgba(18,19,26,.14)}
+.prob h2{font-size:clamp(28px,3.4vw,44px);margin-top:32px}
+.prob .lab{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.sym li{padding:15px 0 15px 22px;border-left:3px solid var(--ink);font-size:18px;line-height:1.45;color:var(--ink);font-weight:500}
+.sym li+li{margin-top:10px}
+.prob .sum{margin-top:30px}
+.prob .sum b{color:var(--ink)}
+
+/* steps (what it does) */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:48px 44px}
+.step figure{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#0b0b0c;box-shadow:0 14px 44px rgba(18,19,26,.14)}
+.step figure img,.step figure video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.step .tag{margin-top:22px}
+.step h3{font-size:26px;text-transform:uppercase;margin:10px 0 8px}
+.step p{max-width:27em}
+.after{text-align:center;margin-top:56px;font-size:19px;font-weight:600;color:var(--ink)}
+
+/* objection */
+.obj{background:var(--ink);color:#dfe1ea;padding:104px 0;text-align:center}
+.obj .q{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8fa6ff}
+.obj h2{color:#fff;font-size:clamp(30px,4vw,54px);text-transform:uppercase;max-width:17em;margin:18px auto 22px}
+.obj p{max-width:34em;margin:0 auto 36px;font-size:19px}
+
+/* faq */
+.faq{max-width:960px;margin-inline:auto}
+.faq h2{text-align:center;font-size:clamp(28px,3.4vw,42px);text-transform:uppercase;margin-bottom:18px}
+.faq details{border-bottom:2px dotted #9a9cab}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 2px;font-size:20px;font-weight:700;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);flex:none;margin-right:6px;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{padding:0 2px 16px;max-width:46em}
+.faq details p:last-child{padding-bottom:26px}
+
+/* founders */
+.fnd .pair{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:860px;margin-inline:auto}
+.fnd article{text-align:center}
+.fnd img{border:5px solid var(--ink);background:#2a2a2c;width:100%;aspect-ratio:1/1;object-fit:cover}
+.fnd h3{font-size:24px;text-transform:uppercase;margin:22px 0 8px}
+.fnd article p{margin:14px auto 12px;max-width:21em;color:var(--ink);font-size:16px;line-height:1.55}
+.fnd article a{color:var(--acc);font-weight:600;text-decoration:none;font-size:15px}
+.fnd article a:hover{text-decoration:underline}
+.fnd blockquote{margin:60px auto 0;max-width:24em;text-align:center;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.3;color:var(--ink);letter-spacing:-.01em}
+.fnd .since{text-align:center;margin-top:16px;font-size:14px;color:var(--mute)}
+
+/* footer */
+footer{background:var(--acc);color:#fff;padding:72px 0 34px}
+footer .cta{text-align:center;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.28)}
+footer .cta h2{color:#fff;font-size:clamp(30px,4.2vw,52px);text-transform:uppercase;margin-bottom:14px}
+footer .cta p{font-size:19px;margin-bottom:28px}
+footer .cta small{display:block;margin-top:18px;font-size:14px}
+footer .mid{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px 0;flex-wrap:wrap}
+footer .mid img{height:30px;width:auto}
+footer .mid nav{display:flex;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.legal{display:grid;grid-template-columns:1fr 1fr;gap:26px 60px;font-size:12px;line-height:1.55;color:rgba(255,255,255,.86);padding-top:8px}
+.legal h2{font-size:12px;color:#fff;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;font-weight:700}
+.legal dl{display:grid;grid-template-columns:150px 1fr;gap:4px 14px}
+.legal dt{opacity:1}
+.legal p{margin-bottom:8px}
+.legal .lp{margin-top:10px}
+.copy{font-size:12px;margin-top:26px;opacity:.85}
+footer .pages{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;font-weight:500;padding:0 0 26px}
+.lk{margin-top:16px;font-size:15px}.lk.l{margin-top:18px}
+.lk a,.faq details p a,a.il{color:var(--acc);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:1300px){.hero .dev,.hero .scr{display:none}}
+@media (max-width:860px){
+  .nav nav{display:none}.nav .btn{margin-left:auto}.nav .wrap{height:64px}
+  .stats ul.n{grid-template-columns:1fr 1fr}
+  .stats{padding-top:40px}
+  .proof{flex-direction:column;align-items:flex-start;margin-top:34px;gap:12px}
+  .card,.two,.prob,.steps,.legal{grid-template-columns:1fr}
+  .card{gap:22px;padding:18px 18px 26px}
+  .band{padding:28px 0 64px}
+  .prob{gap:36px}.two{gap:60px}.steps{gap:44px}
+  .hd{margin-bottom:40px}
+  .fnd .pair{gap:16px}
+  .fnd img{border-width:4px}
+  .fnd h3{font-size:16px;margin-top:14px}
+  .fnd article p{font-size:14px;line-height:1.5}
+  .fnd blockquote{margin-top:44px}
+  .sec,.obj{padding:68px 0}
+  .hero .in{padding:56px 0 60px}
+  .step h3{font-size:22px}
+  .btn{padding:0 30px;width:100%}
+  .btn.sm{width:auto}
+  .faq summary{font-size:18px}
+  .legal dl{grid-template-columns:118px 1fr}
+  .bar{font-size:13px}
+}
+
+/* inner pages */
+.crumbs{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.crumbs a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.crumbs li{display:inline}.crumbs li+li::before{content:"/";margin:0 10px;color:var(--line)}
+.ph{background:var(--grey);padding:64px 0 72px}
+.ph .wrap{max-width:900px}
+.ph h1{font-size:clamp(30px,4.2vw,52px);line-height:1.08;letter-spacing:-.025em}
+.ph .lede p{font-size:clamp(18px,1.7vw,21px);line-height:1.5;color:var(--ink);margin-top:22px;max-width:36em}
+.ph .by{font-size:14px;color:var(--mute);margin-top:18px}.ph .by a{color:var(--acc);font-weight:600;text-decoration:none}
+.ph .btn{margin-top:30px}
+.ph small{display:block;margin-top:14px;font-size:14px;color:var(--mute)}
+.art{padding:64px 0 96px}
+.art .wrap{max-width:900px}
+.art figure.pic{border-radius:12px;overflow:hidden;background:#0b0b0c;box-shadow:0 14px 44px rgba(18,19,26,.14);margin-bottom:8px}
+.art figure.pic img{width:100%;height:auto}
+.art figcaption{background:var(--ink);color:#fff;font-size:13px;padding:10px 14px}
+.art .txt{max-width:720px}
+.art h2{font-size:clamp(24px,2.8vw,34px);text-transform:uppercase;margin:60px 0 18px}
+.art h3{font-size:19px;margin:28px 0 6px;letter-spacing:-.01em}
+.art p{margin-bottom:16px}
+.art p b,.art li b{color:var(--ink)}
+.art a{color:var(--acc);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.art ul.ticks{margin:6px 0 20px}
+.art ol{margin:6px 0 20px;padding-left:0;counter-reset:n}
+.art ol li{position:relative;padding-left:40px;margin-bottom:12px;counter-increment:n}
+.art ol li::before{content:counter(n);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-size:13px;font-weight:700;display:grid;place-items:center}
+.art .tw{overflow-x:auto;margin:10px 0 24px}
+.art table{border-collapse:collapse;width:100%;font-size:16px}
+.art th{background:var(--ink);color:#fff;text-align:left;padding:12px 16px;font-weight:700}
+.art td{padding:12px 16px;border-bottom:1px solid var(--line);color:var(--ink)}
+.art .cta{margin:36px 0 8px}
+.art .cta a.btn{color:#fff;text-decoration:none}
+.art .cta small{display:block;margin-top:12px;font-size:14px;color:var(--mute)}
+.art .faqi{border-bottom:2px dotted #9a9cab;padding:6px 0 10px}
+.art .tmn{font-size:13px;color:var(--mute);margin-top:36px}
+.more{background:var(--soft);padding:64px 0}
+.more h2{font-size:22px;text-transform:uppercase;margin-bottom:24px;text-align:center}
+.more ul{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.more a{display:block;height:100%;background:#fff;border-radius:10px;box-shadow:0 8px 28px rgba(18,19,26,.08);padding:22px 24px;text-decoration:none;color:var(--ink);font-weight:700;line-height:1.35}
+.more a span{display:block;margin-top:8px;font-weight:400;font-size:14px;color:var(--body)}
+.more a:hover{box-shadow:0 12px 36px rgba(18,19,26,.14)}
+footer .pages{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;font-weight:500;padding:0 0 26px}
+.art figure.vid video{display:block;width:100%;aspect-ratio:16/9;background:#0b0b0c}
+.art .fnd{margin-bottom:8px}.art .fnd a{text-decoration:none}
+.art .co th{width:32%;vertical-align:top}.art .co td{overflow-wrap:anywhere}
+.art td a{font-weight:600}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.calc fieldset{border:0;margin:0;padding:28px;background:var(--soft);border-radius:12px}
+.calc legend{float:left;width:100%;font-weight:800;font-size:18px;color:var(--ink);text-transform:uppercase;letter-spacing:-.01em;margin-bottom:6px;padding:0}
+.calc .hint{clear:both;font-size:13px;color:var(--mute);margin-bottom:14px}
+.calc label{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:9px 0;font-size:16px;color:var(--ink);font-weight:500;clear:both}
+.calc input{width:104px;min-height:46px;border:2px solid var(--line);border-radius:8px;padding:0 12px;font:600 17px "Poppins",system-ui,sans-serif;color:var(--ink);text-align:right;background:#fff}
+.calc input:focus{border-color:var(--acc);outline:0}
+.calc .sub{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:16px 0 2px;clear:both}
+.calc .out{background:var(--ink);color:#dfe1ea;border-radius:12px;padding:28px}
+.calc .out h2{color:#fff;font-size:18px;margin:0 0 14px;text-transform:uppercase}
+.calc .big{display:block;font-size:40px;font-weight:800;color:#fff;line-height:1.05;letter-spacing:-.03em}
+.calc .out p{margin:4px 0 0;font-size:15px}
+.calc .out hr{border:0;border-top:1px solid rgba(255,255,255,.18);margin:20px 0}
+.calc .vbar{display:grid;grid-template-columns:86px 1fr 46px;gap:10px;align-items:center;font-size:14px;margin-top:8px}
+.calc .vbar i{display:block;height:12px;border-radius:6px;background:#8fa6ff;min-width:2px}
+.calc .vbar b{color:#fff;text-align:right;font-weight:600}
+.calc .own{font-size:13px;color:#aeb4c8;margin-top:18px}
+@media (max-width:860px){.calc{grid-template-columns:1fr}.calc fieldset,.calc .out{padding:22px}.ph{padding:40px 0 48px}.art{padding:40px 0 64px}.art h2{margin-top:44px}.more ul{grid-template-columns:1fr}}
+.art h3[id]{scroll-margin-top:96px}
+.ph .lede a{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.art .wrap>.txt:first-child>h2:first-child{margin-top:0}
+.art .when{font-size:14px;color:var(--mute);margin:0 0 8px}
+.art .tw.wide table{min-width:620px}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/#webpage",
+   "url": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/",
+   "name": "Braze Canvas Pre-Launch Checklist: 12 Ordered Checks | BigM",
+   "description": "Twelve checks before you launch a Braze Canvas, in order: first what cannot be changed after launch, then audience, content and journey logic.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://bigmlabs.com/#website"
+   },
+   "about": {
+    "@id": "https://bigmlabs.com/#organization"
+   },
+   "primaryImageOfPage": "https://bigmlabs.com/assets/og-blog-braze-canvas-pre-launch-checklist.jpg",
+   "breadcrumb": {
+    "@id": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/#breadcrumb"
+   },
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://bigmlabs.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://bigmlabs.com/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Braze Canvas pre-launch checklist",
+     "item": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What can you not change after a Braze Canvas is live?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Conversion events cannot be edited. The control variant's share can only be decreased. Groups in an existing Audience Paths or Action Paths step cannot be added, removed or reordered (Braze: edit Canvases after launch)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How early should the checks be finished?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For a Canvas with local-time entry, Braze says to launch at least 24 hours before the intended entry time (Canvas QA checklist). So for such a Canvas the checks have to be finished at least a day before the first entry."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can AI do the pre-launch check?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Part of it. Rules can check setup, structure, links and fallbacks as they are written. Test sends and previews for a real user still need a person, by Braze's own account (Agentic Standards)."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this Braze's official checklist?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The official one is the Canvas QA checklist in Braze's documentation. This post is our reading of it, ordered by what a mistake costs. BigM is an independent company. It works with Braze and is not affiliated with Braze, Inc."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/#article",
+   "headline": "A pre-launch checklist for a Braze Canvas, and which checks to do first",
+   "description": "Twelve checks before you launch a Braze Canvas, in order: first what cannot be changed after launch, then audience, content and journey logic.",
+   "image": "https://bigmlabs.com/assets/og-blog-braze-canvas-pre-launch-checklist.jpg",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "inLanguage": "en",
+   "author": {
+    "@type": "Person",
+    "@id": "https://bigmlabs.com/#oguz-kullelioglu",
+    "name": "Oguz Kullelioglu",
+    "url": "https://www.linkedin.com/in/oguz-kullelioglu-9135202a4/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://bigmlabs.com/#organization",
+    "name": "BigM",
+    "url": "https://bigmlabs.com/"
+   },
+   "mainEntityOfPage": {
+    "@id": "https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/#webpage"
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="../../"><img src="../../assets/logo-on-dark.png" width="321" height="96" alt="BigM home"></a>
+    <nav aria-label="Sections">
+      <a href="../../#products">Products</a>
+      <a href="../../#does">How it works</a>
+      <a href="../../#faq">Questions</a>
+      <a href="../../#founders">Founders</a>
+    </nav>
+    <a class="btn sm" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Book a call</a>
+  </div>
+</header>
+<main id="main">
+<section class="ph">
+  <div class="wrap">
+    <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../../">Home</a></li><li><a href="../../blog/">Blog</a></li><li aria-current="page">Braze Canvas pre-launch checklist</li></ol></nav>
+    <h1>A pre-launch checklist for a Braze Canvas, and which checks to do first</h1>
+    <div class="lede"><p>Check first what <a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">Braze does not let you change after launch</a>: the conversion events, a control group (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">it cannot be added later</a>, and its share can only go down) and the groups in an existing path step. Then check who gets in, what each person sees and how the journey behaves, in that order.</p></div>
+    <p class="by">By <a href="../../about/">Oguz Kullelioglu</a>, co-founder of BigM. Published 22 December 2026.</p>
+    <a class="btn" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Show me in 15 minutes</a>
+    <small>A live call with a co-founder. No slides.</small>
+  </div>
+</section>
+<article class="art">
+  <div class="wrap">
+    <figure class="pic"><img src="../../assets/check-poster.webp" width="1920" height="1080" fetchpriority="high" decoding="async" alt="An AI agent checks a draft at its desk"><figcaption>The check step, from a recorded run of the product.</figcaption></figure>
+    <div class="txt">
+<h2>Why the order matters</h2>
+<p>Braze publishes a full <a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">Canvas QA checklist</a> in five phases. It is the reference, and you should use it. This post answers a narrower question: when time is short, which checks come first?</p>
+<p>Our rule: check in the order of what a mistake costs. Braze is direct about fixing things later: "it's best practice to avoid editing live Canvases as there may be unexpected behavior" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">Braze: edit Canvases after launch</a>).</p>
+<div class="tw wide"><table>
+<tr><th>Order</th><th>What to check</th><th>Why it comes here</th></tr>
+<tr><td>1</td><td>What cannot be edited after launch</td><td>The mistake cannot be edited out. The way round it is a new step or a new Canvas</td></tr>
+<tr><td>2</td><td>Who gets in</td><td>A message sent to the wrong person cannot be taken back</td></tr>
+<tr><td>3</td><td>What each person sees</td><td>A broken message is seen by the customer</td></tr>
+<tr><td>4</td><td>How the journey behaves</td><td>Logic errors show up later, and some can still be fixed</td></tr>
+</table></div>
+<h2>The twelve checks</h2>
+<p>Each check links to the Braze page it comes from: the <a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">Canvas QA checklist</a>, or the edit rules on Braze's page about <a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">editing Canvases after launch</a>.</p>
+<h3>First: what cannot be edited after launch</h3>
+<ul class="ticks">
+<li><b>1. Conversion events match the measure in the brief.</b> After launch, "Conversion events can't be edited" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">edit rules</a>).</li>
+<li><b>2. The control group exists and has the right size.</b> "You can't add a control group retrospectively" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>), and the control variant's share "may only be decreased after launch" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">edit rules</a>).</li>
+<li><b>3. The groups in each Audience Paths and Action Paths step are final.</b> After launch you "can't add, remove, or reorder groups" in an existing step. Braze's way round: "Create a new step with the groups you need, or duplicate the Canvas" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">edit rules</a>).</li>
+</ul>
+<h3>Second: who gets in</h3>
+<ul class="ticks">
+<li><b>4. The audience size looks right, and a known test user matches.</b> Braze: "Unexpectedly low numbers often point to a filter issue" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+<li><b>5. The Canvas does not collide with a live one.</b> Check "audience and persona overlap and suppression lists" when several Canvases run at once (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+<li><b>6. Re-eligibility and frequency capping are set on purpose.</b> The re-eligibility window is there "to prevent over-messaging or retargeting issues" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+<li><b>7. Local-time entry has its buffer.</b> Launch "at least 24 hours before the intended entry time so no time zone misses the window" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+</ul>
+<h3>Third: what each person sees</h3>
+<ul class="ticks">
+<li><b>8. Personalisation has a fallback in every variant.</b> Make sure "default values populate when data is missing" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+<li><b>9. Connected Content has abort logic</b>, so "failed API calls don't send broken messages" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+<li><b>10. Required footers and opt-out links are present and tested</b> (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+</ul>
+<h3>Fourth: how the journey behaves</h3>
+<ul class="ticks">
+<li><b>11. With action-based entry, the trigger cannot fire before the audience criteria are met.</b> Otherwise "eligible users may never enter" (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+<li><b>12. Test messages go to an internal test group.</b> Braze also lists a live end-to-end test. It marks that test as optional and recommends it for complex journeys (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</li>
+</ul>
+<p>After launch, watch the first minutes and hours. Braze's list for them starts with deliverability and with many entries but few sends (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">QA checklist</a>).</p>
+<h2>What rules can check, and what needs a person</h2>
+<p>Braze's Agentic Standards can run several of these checks as rules. Its Canvas rulesets cover setup, including "naming conventions, tags, conversion events, entry schedule, and re-entry settings", as well as structure, audience, content, links, personalisation and compliance. Each rule reports pass, warning or fail (<a href="https://www.braze.com/docs/user_guide/brazeai/agents/agentic_standards" rel="noopener">Agentic Standards</a>).</p>
+<p>The <a href="https://www.braze.com/docs/user_guide/brazeai/agents/agentic_standards" rel="noopener">same page</a> says what the rules do not do. They "don't send messages, render them for individual users, or read external pages". Liquid is evaluated "as it's written, not as it renders for a user". They cannot look up a user or a segment, and "can only evaluate the targeting settings on the campaign or Canvas itself". Braze's advice: "keep your existing manual checks for these areas".</p>
+<p>So let rules do the checks that are the same every time. Keep people on the checks that need a real customer's view: test sends and previews. If your team needs a formal sign-off, Braze has an approval workflow, and it is off by default (<a href="https://www.braze.com/docs/user_guide/messaging/governance/approvals" rel="noopener">Approvals</a>).</p>
+<p>BigM's AI CRM team runs its checks before the work reaches your people. Every brief is checked against your live journeys at the plan step, and a draft that breaks one of your rules is sent back before you ever see it. Your team approves every launch. More on <a href="../../braze-ai-agents/">AI agents for Braze</a>, and on why to <a href="../../crm-campaign-velocity/">check early</a>.</p>
+<p class="cta"><a class="btn" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Show me in 15 minutes</a><small>A live call with a co-founder. No slides.</small></p>
+<h2 id="questions">Questions</h2>
+<div class="faqi"><h3>What can you not change after a Braze Canvas is live?</h3><p>Conversion events cannot be edited. The control variant's share can only be decreased. Groups in an existing Audience Paths or Action Paths step cannot be added, removed or reordered (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/managing_canvases/change_your_canvas_after_launch" rel="noopener">Braze: edit Canvases after launch</a>).</p></div><div class="faqi"><h3>How early should the checks be finished?</h3><p>For a Canvas with local-time entry, Braze says to launch at least 24 hours before the intended entry time (<a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">Canvas QA checklist</a>). So for such a Canvas the checks have to be finished at least a day before the first entry.</p></div><div class="faqi"><h3>Can AI do the pre-launch check?</h3><p>Part of it. Rules can check setup, structure, links and fallbacks as they are written. Test sends and previews for a real user still need a person, by Braze's own account (<a href="https://www.braze.com/docs/user_guide/brazeai/agents/agentic_standards" rel="noopener">Agentic Standards</a>).</p></div><div class="faqi"><h3>Is this Braze's official checklist?</h3><p>No. The official one is the <a href="https://www.braze.com/docs/user_guide/messaging/canvas/ideas_and_strategies/pre_post_launch_checklist" rel="noopener">Canvas QA checklist</a> in Braze's documentation. This post is our reading of it, ordered by what a mistake costs. BigM is an independent company. It works with Braze and is not affiliated with Braze, Inc.</p></div>
+<p class="tmn">Braze is a trademark of Braze, Inc. Product names are used to describe compatibility only. Quotations are from the linked Braze pages as read on 22 December 2026.</p>
+    </div>
+  </div>
+</article>
+<section class="more" aria-label="Read next">
+  <div class="wrap"><h2>Read next</h2><ul><li><a href="../../braze-ai-agents/">AI agents for Braze<span>From brief to an approved campaign.</span></a></li><li><a href="../../blog/crm-campaign-brief-template/">The CRM campaign brief template<span>Ten fields on one page.</span></a></li><li><a href="../../crm-campaign-velocity/">CRM campaign velocity<span>Why campaigns are slow, and how to fix it.</span></a></li></ul></div>
+</section>
+</main>
+<footer id="book">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Ready for a campaign a week?</h2>
+      <p>15 minutes. We show it working live.</p>
+      <a class="btn inv" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Show me in 15 minutes</a>
+      <small>Or write to <a href="mailto:oguz@bigmlabs.com"><u>oguz@bigmlabs.com</u></a></small>
+    </div>
+    <div class="mid">
+      <a href="../../"><img src="../../assets/logo-on-dark.png" width="321" height="96" alt="BigM" loading="lazy"></a>
+      <nav aria-label="Footer">
+        <a href="../../#legal">Legal notice (Impressum)</a>
+        <a href="../../#privacy">Privacy</a>
+        <a href="https://bigm.live/login" rel="noopener">Client login</a>
+        <a href="mailto:oguz@bigmlabs.com">oguz@bigmlabs.com</a>
+      </nav>
+    </div>
+    <nav class="pages" aria-label="Pages"><a href="../../">Home</a><a href="../../ai-crm-team/">The AI CRM team</a><a href="../../braze-ai-agents/">AI agents for Braze</a><a href="../../crm-campaign-velocity/">CRM campaign velocity</a><a href="../../multi-brand-crm/">Multi-brand CRM</a><a href="../../pilot/">The 30 day pilot</a><a href="../../film/">Watch the film</a><a href="../../about/">About BigM</a><a href="../../crm-campaign-velocity-calculator/">Velocity calculator</a><a href="../../ai-assistant/">AI assistant</a><a href="../../compare/braze-ai-vs-ai-crm-team/">Braze's own AI or an AI CRM team</a><a href="../../glossary/agentic-crm/">What is agentic CRM?</a><a href="../../blog/">Blog</a><a href="../../blog/salesforce-braze-acquisition/">Salesforce and Braze</a><a href="../../blog/crm-campaign-brief-template/">Brief template</a><a href="../../blog/braze-canvas-pre-launch-checklist/">Canvas checklist</a></nav>
+    <p class="copy">&copy; 2026 BIGM INNOVATIVE SOLUTIONS - FZCO. BigM is its brand. Braze is a trademark of Braze, Inc. BigM is an independent company and is not affiliated with Braze, Inc.</p>
+  </div>
+</footer>
+
+</body>
+</html>
