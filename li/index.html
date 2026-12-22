@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI CRM Team for Braze: A Campaign Every Week | BigM</title>
+<meta name="description" content="BigM is an AI CRM team: AI agents that plan, build and check every campaign in Braze. Your team approves each launch. Go from two a month to one a week.">
+<link rel="canonical" href="https://bigmlabs.com/">
+<meta name="robots" content="noindex,follow">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BigM">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://bigmlabs.com/">
+<meta property="og:title" content="BigM: the AI CRM team that ships a campaign every week">
+<meta property="og:description" content="AI agents plan, build and check every campaign in the CRM platform you already use. Your people approve. Then it ships.">
+<meta property="og:image" content="https://bigmlabs.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BigM: an AI CRM team that plans, builds and checks every campaign">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BigM: the AI CRM team that ships a campaign every week">
+<meta name="twitter:description" content="AI agents plan, build and check every campaign. Your people approve. Then it ships.">
+<meta name="twitter:image" content="https://bigmlabs.com/assets/og.jpg">
+<meta name="twitter:image:alt" content="BigM: an AI CRM team that plans, builds and checks every campaign">
+<meta name="theme-color" content="#12131A">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="../assets/favicon.png" sizes="64x64">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/poppins-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<script>
+/* ------------------------------------------------------------------
+   SITE CONFIG. The only values the owner needs to touch.
+   The three claims ship in their STRONG form (confirmed by the owner).
+   To fall back, set a variant to "SAFE". Nothing else changes.
+   With scripts off, the page shows the STRONG wording from the HTML.
+   ------------------------------------------------------------------ */
+var BOOKING_URL  = "https://calendar.app.google/5u4VdSN9JeFa3ykJA";              // every call button
+var LINKEDIN_URL = "https://www.linkedin.com/in/oguz-kullelioglu-9135202a4/";    // Oguz
+var LINKEDIN_URL_UMUR = "https://www.linkedin.com/in/umurtuner/";              // Umur
+
+var PROOF_VARIANT   = "STRONG";   // STRONG | SAFE   the client proof line
+var OUTCOME_VARIANT = "STRONG";   // STRONG | SAFE   the campaign cadence claim
+var BRAZE_VARIANT   = "STRONG";   // STRONG | SAFE   the Braze line
+
+var PROOF_LINES = {
+  STRONG: "A global FMCG brand's CRM team runs on it today. Built to run 200 brands from one platform.",
+  SAFE:   "Built with the CRM team of a global FMCG brand. Designed to run 200 brands from one platform."
+};
+var HEADLINES = {        // follows OUTCOME_VARIANT
+  STRONG: "Want a CRM campaign every week?",
+  SAFE:   "Want an AI team to build your CRM campaigns?"
+};
+var OUTCOME_LINES = {
+  STRONG: "Teams go from a couple of campaigns a month to one a week.",
+  SAFE:   "Your team approves. The agents do the rest."
+};
+var BRAZE_LINES = {
+  STRONG: "Works with Braze today.",
+  SAFE:   "Built for Braze."
+};
+document.documentElement.className = "js";
+</script>
+
+<style>
+@font-face{font-family:"Poppins";src:url(../assets/poppins-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../assets/poppins-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../assets/poppins-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../assets/poppins-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Poppins";src:url(../assets/poppins-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap}
+:root{--ink:#12131a;--body:#33353f;--mute:#585b67;--acc:#1b4dff;--acc-d:#0f37cf;--grey:#ededee;--soft:#f7f7f8;--line:#d9dadf;--wrap:1120px;--gut:22px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--body);font-family:"Poppins",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+img{height:auto}
+h1,h2,h3,p,ul,ol,figure,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit}
+.wrap{width:min(var(--wrap),100% - 2*var(--gut));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:10px 16px;z-index:100}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+h1,h2,h3{color:var(--ink);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.caps{text-transform:uppercase}
+.acc{color:var(--acc)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 44px;border-radius:999px;background:var(--acc);color:#fff;font-weight:700;font-size:17px;letter-spacing:.01em;text-transform:uppercase;text-decoration:none;transition:background .2s,transform .2s}
+.btn:hover{background:var(--acc-d);transform:translateY(-1px)}
+.btn.sm{min-height:46px;padding:0 26px;font-size:15px;text-transform:none;font-weight:600}
+.btn.inv{background:#fff;color:var(--acc)}
+.btn.inv:hover{background:#eef1ff}
+
+/* announcement + nav */
+.bar{background:var(--acc);color:#fff;text-align:center;font-size:15px;font-weight:600;padding:12px var(--gut)}
+.bar a{text-decoration:none}
+.bar b{display:inline-block;background:#fff;color:var(--ink);font-size:11px;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:2px 9px;margin-right:8px;vertical-align:2px}
+.bar span{font-weight:400;opacity:.95}
+.nav{background:var(--ink);position:sticky;top:0;z-index:40}
+.nav .wrap{height:76px;display:flex;align-items:center;gap:36px}
+.nav .logo img{height:26px;width:auto}
+.nav nav{display:flex;gap:30px;margin-left:auto}
+.nav nav a{color:#fff;font-size:15px;font-weight:500;text-decoration:none}
+.nav nav a:hover{color:#b8c6ff}
+
+/* hero */
+.hero{background:var(--grey);position:relative;overflow:hidden}
+.hero .in{position:relative;z-index:2;text-align:center;padding:104px 0 96px;max-width:660px;margin-inline:auto}
+.hero h1{font-size:clamp(36px,4.9vw,62px);text-transform:uppercase;line-height:1.06;letter-spacing:-.025em}
+.hero p{font-size:clamp(17px,1.6vw,21px);line-height:1.5;color:var(--ink);margin:24px auto 34px;max-width:26em}
+.hero p b{font-weight:600}
+.hero .scr{position:absolute;top:96px;left:calc(50% - 700px);width:320px;height:420px;z-index:1;border:5px solid var(--ink);border-radius:14px;overflow:hidden;background:var(--ink);box-shadow:0 24px 40px rgba(0,0,0,.2);transform:rotate(-2deg)}
+.hero .scr img{width:100%;height:100%;object-fit:cover;object-position:38% 50%}
+.hero .dev{position:absolute;top:64px;right:calc(50% - 690px);height:580px;width:auto;z-index:1;filter:drop-shadow(0 24px 40px rgba(0,0,0,.2))}
+.hero small{display:block;margin-top:18px;font-size:14px;color:var(--mute)}
+
+/* stats + proof strip */
+.stats{padding:56px 0 0}
+.stats ul.n{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.stats ul.n li{border-left:3px solid var(--acc);padding:2px 0 2px 20px}
+.stats b{display:block;font-size:clamp(32px,3.6vw,48px);font-weight:800;color:var(--ink);line-height:1;letter-spacing:-.03em}
+.stats ul.n span{display:block;margin-top:10px;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);line-height:1.45}
+.proof{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 40px;margin-top:48px;padding:22px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600;color:var(--ink)}
+.proof li{position:relative;padding-left:30px}
+.proof li::before,.ticks li::before{content:"";position:absolute;left:0;top:3px;width:20px;height:20px;border-radius:50%;background:var(--acc) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5.5 10.4l3 3 6-6.6' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+
+/* film card */
+.band{background:linear-gradient(#fff,var(--soft) 38%);padding:40px 0 96px}
+.card{background:#fff;border-radius:12px;box-shadow:0 14px 50px rgba(18,19,26,.12);display:grid;grid-template-columns:1.35fr 1fr;gap:48px;align-items:center;padding:28px 44px 28px 28px}
+.film{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:16/9;background:#0b0b0c}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film #filmVid{display:none}
+.film.playing #filmVid{display:block}
+.film.playing #filmLoop,.film.playing button{display:none}
+.film button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(transparent 55%,rgba(0,0,0,.45));cursor:pointer;display:grid;place-items:center}
+.film button span{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--acc);color:#fff;box-shadow:0 10px 30px rgba(27,77,255,.45);transition:transform .2s}
+.film button:hover span{transform:scale(1.06)}
+.tag{display:inline-block;background:var(--acc);color:#fff;font-size:12px;font-weight:700;border-radius:3px;padding:3px 9px;letter-spacing:.02em}
+.tag.k{background:var(--ink)}
+.card h2{font-size:clamp(24px,2.6vw,34px);text-transform:uppercase;margin:14px 0 12px}
+.card p{margin-bottom:26px}
+
+/* section */
+.sec{padding:104px 0}
+.sec.soft{background:var(--soft)}
+.sec.cream{background:#f4f1ea}
+.hd{text-align:center;max-width:780px;margin:0 auto 60px}
+.hd h2{font-size:clamp(28px,3.6vw,46px);text-transform:uppercase}
+.hd p{margin-top:14px;font-size:19px;color:var(--ink)}
+.hd::after{content:"";display:block;height:1px;background:var(--line);margin:36px auto 0;max-width:560px}
+
+/* two products */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.prod{text-align:center}
+.prod h3{font-size:24px;text-transform:uppercase;margin:12px 0 20px}
+.prod figure{border-radius:12px;overflow:hidden;background:#0b0b0c;aspect-ratio:16/10;box-shadow:0 14px 44px rgba(18,19,26,.14)}
+.prod figure img{width:100%;height:100%;object-fit:cover}
+.prod figure.lt{background:#eef0f3}
+.prod figure.lt img{object-position:0 0}
+.prod ul{text-align:left;margin:28px auto 28px;max-width:26em}
+.ticks li{position:relative;padding:0 0 0 34px;margin-bottom:12px;line-height:1.5}
+.note{text-align:center;font-size:13px;color:var(--mute);margin-top:44px}
+
+/* problem */
+.prob{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.prob figure{border-radius:12px;overflow:hidden;box-shadow:0 14px 44px rgba(18,19,26,.14)}
+.prob h2{font-size:clamp(28px,3.4vw,44px);margin-top:32px}
+.prob .lab{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.sym li{padding:15px 0 15px 22px;border-left:3px solid var(--ink);font-size:18px;line-height:1.45;color:var(--ink);font-weight:500}
+.sym li+li{margin-top:10px}
+.prob .sum{margin-top:30px}
+.prob .sum b{color:var(--ink)}
+
+/* steps (what it does) */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:48px 44px}
+.step figure{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#0b0b0c;box-shadow:0 14px 44px rgba(18,19,26,.14)}
+.step figure img,.step figure video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.step .tag{margin-top:22px}
+.step h3{font-size:26px;text-transform:uppercase;margin:10px 0 8px}
+.step p{max-width:27em}
+.after{text-align:center;margin-top:56px;font-size:19px;font-weight:600;color:var(--ink)}
+
+/* objection */
+.obj{background:var(--ink);color:#dfe1ea;padding:104px 0;text-align:center}
+.obj .q{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#8fa6ff}
+.obj h2{color:#fff;font-size:clamp(30px,4vw,54px);text-transform:uppercase;max-width:17em;margin:18px auto 22px}
+.obj p{max-width:34em;margin:0 auto 36px;font-size:19px}
+
+/* faq */
+.faq{max-width:960px;margin-inline:auto}
+.faq h2{text-align:center;font-size:clamp(28px,3.4vw,42px);text-transform:uppercase;margin-bottom:18px}
+.faq details{border-bottom:2px dotted #9a9cab}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 2px;font-size:20px;font-weight:700;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";width:10px;height:10px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(45deg);flex:none;margin-right:6px;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(-135deg)}
+.faq details p{padding:0 2px 16px;max-width:46em}
+.faq details p:last-child{padding-bottom:26px}
+
+/* founders */
+.fnd .pair{display:grid;grid-template-columns:1fr 1fr;gap:48px;max-width:860px;margin-inline:auto}
+.fnd article{text-align:center}
+.fnd img{border:5px solid var(--ink);background:#2a2a2c;width:100%;aspect-ratio:1/1;object-fit:cover}
+.fnd h3{font-size:24px;text-transform:uppercase;margin:22px 0 8px}
+.fnd article p{margin:14px auto 12px;max-width:21em;color:var(--ink);font-size:16px;line-height:1.55}
+.fnd article a{color:var(--acc);font-weight:600;text-decoration:none;font-size:15px}
+.fnd article a:hover{text-decoration:underline}
+.fnd blockquote{margin:60px auto 0;max-width:24em;text-align:center;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.3;color:var(--ink);letter-spacing:-.01em}
+.fnd .since{text-align:center;margin-top:16px;font-size:14px;color:var(--mute)}
+
+/* footer */
+footer{background:var(--acc);color:#fff;padding:72px 0 34px}
+footer .cta{text-align:center;padding-bottom:56px;border-bottom:1px solid rgba(255,255,255,.28)}
+footer .cta h2{color:#fff;font-size:clamp(30px,4.2vw,52px);text-transform:uppercase;margin-bottom:14px}
+footer .cta p{font-size:19px;margin-bottom:28px}
+footer .cta small{display:block;margin-top:18px;font-size:14px}
+footer .mid{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:30px 0;flex-wrap:wrap}
+footer .mid img{height:30px;width:auto}
+footer .mid nav{display:flex;gap:28px;flex-wrap:wrap;font-size:15px;font-weight:500}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+.legal{display:grid;grid-template-columns:1fr 1fr;gap:26px 60px;font-size:12px;line-height:1.55;color:rgba(255,255,255,.86);padding-top:8px}
+.legal h2{font-size:12px;color:#fff;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px;font-weight:700}
+.legal dl{display:grid;grid-template-columns:150px 1fr;gap:4px 14px}
+.legal dt{opacity:1}
+.legal p{margin-bottom:8px}
+.legal .lp{margin-top:10px}
+.copy{font-size:12px;margin-top:26px;opacity:.85}
+footer .pages{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;font-weight:500;padding:0 0 26px}
+.lk{margin-top:16px;font-size:15px}.lk.l{margin-top:18px}
+.lk a,.faq details p a,a.il{color:var(--acc);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+
+@media (max-width:1300px){.hero .dev,.hero .scr{display:none}}
+@media (max-width:860px){
+  .nav nav{display:none}.nav .btn{margin-left:auto}.nav .wrap{height:64px}
+  .stats ul.n{grid-template-columns:1fr 1fr}
+  .stats{padding-top:40px}
+  .proof{flex-direction:column;align-items:flex-start;margin-top:34px;gap:12px}
+  .card,.two,.prob,.steps,.legal{grid-template-columns:1fr}
+  .card{gap:22px;padding:18px 18px 26px}
+  .band{padding:28px 0 64px}
+  .prob{gap:36px}.two{gap:60px}.steps{gap:44px}
+  .hd{margin-bottom:40px}
+  .fnd .pair{gap:16px}
+  .fnd img{border-width:4px}
+  .fnd h3{font-size:16px;margin-top:14px}
+  .fnd article p{font-size:14px;line-height:1.5}
+  .fnd blockquote{margin-top:44px}
+  .sec,.obj{padding:68px 0}
+  .hero .in{padding:56px 0 60px}
+  .step h3{font-size:22px}
+  .btn{padding:0 30px;width:100%}
+  .btn.sm{width:auto}
+  .faq summary{font-size:18px}
+  .legal dl{grid-template-columns:118px 1fr}
+  .bar{font-size:13px}
+}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://bigmlabs.com/#organization",
+   "name": "BigM",
+   "alternateName": [
+    "BigM Labs",
+    "bigmlabs"
+   ],
+   "legalName": "BIGM INNOVATIVE SOLUTIONS - FZCO",
+   "url": "https://bigmlabs.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://bigmlabs.com/#logo",
+    "url": "https://bigmlabs.com/assets/apple-touch-icon.png"
+   },
+   "image": "https://bigmlabs.com/assets/og.jpg",
+   "description": "BigM builds two AI teams: an AI CRM team that plans, builds and checks CRM campaigns inside the customer's existing CRM platform, and an AI assistant that answers customers on phone, WhatsApp, web chat and email.",
+   "foundingDate": "2026-01",
+   "email": "oguz@bigmlabs.com",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Premises 92346-001, IFZA Business Park, Building A1, Dubai Digital Park, Dubai Silicon Oasis",
+    "postOfficeBoxNumber": "342001",
+    "addressLocality": "Dubai",
+    "addressCountry": "AE"
+   },
+   "founder": [
+    {
+     "@id": "https://bigmlabs.com/#oguz-kullelioglu"
+    },
+    {
+     "@id": "https://bigmlabs.com/#umur-tuner"
+    }
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "sales",
+    "email": "oguz@bigmlabs.com",
+    "url": "https://calendar.app.google/5u4VdSN9JeFa3ykJA",
+    "availableLanguage": [
+     "en"
+    ]
+   },
+   "knowsAbout": [
+    "CRM campaign operations",
+    "Lifecycle marketing",
+    "Marketing automation",
+    "AI agents",
+    "Braze",
+    "Conversational AI for customer service"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/company/bigmai"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://bigmlabs.com/#website",
+   "url": "https://bigmlabs.com/",
+   "name": "BigM",
+   "alternateName": "BigM Labs",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://bigmlabs.com/#organization"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://bigmlabs.com/#webpage",
+   "url": "https://bigmlabs.com/",
+   "name": "AI CRM Team for Braze: A Campaign Every Week | BigM",
+   "description": "BigM is an AI CRM team: AI agents that plan, build and check every campaign in Braze. Your team approves each launch. Go from two a month to one a week.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://bigmlabs.com/#website"
+   },
+   "about": {
+    "@id": "https://bigmlabs.com/#organization"
+   },
+   "primaryImageOfPage": "https://bigmlabs.com/assets/og.jpg"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bigmlabs.com/#oguz-kullelioglu",
+   "name": "Oguz Kullelioglu",
+   "jobTitle": "Co-founder",
+   "description": "Co-founder of BigM. Runs the commercial side: every client call and the terms of each engagement.",
+   "image": "https://bigmlabs.com/assets/founder-oguz.jpg",
+   "worksFor": {
+    "@id": "https://bigmlabs.com/#organization"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/oguz-kullelioglu-9135202a4/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://bigmlabs.com/#umur-tuner",
+   "name": "Umur Tuner",
+   "jobTitle": "Co-founder",
+   "description": "Co-founder of BigM. Runs product and engineering: he built the BigM engine and its approval workflow.",
+   "image": "https://bigmlabs.com/assets/founder-umur.jpg",
+   "worksFor": {
+    "@id": "https://bigmlabs.com/#organization"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/umurtuner/"
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://bigmlabs.com/#ai-crm-team",
+   "name": "BigM AI CRM team",
+   "serviceType": "CRM campaign operations",
+   "url": "https://bigmlabs.com/#products",
+   "description": "AI agents that plan, build and check CRM campaigns inside the customer's existing CRM platform. Works with Braze today. The customer's team approves every launch.",
+   "featureList": [
+    "Reads and sizes every brief and checks it against live journeys",
+    "Drafts the journey, copy and test in the CRM platform the team already uses",
+    "Sends back drafts that break one of the customer's rules",
+    "Nothing is sent without a person on the customer's team saying yes"
+   ],
+   "audience": {
+    "@type": "BusinessAudience",
+    "name": "CRM, lifecycle and marketing teams that run campaigns across many brands"
+   },
+   "provider": {
+    "@id": "https://bigmlabs.com/#organization"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://bigmlabs.com/#ai-assistant",
+   "name": "BigM AI assistant",
+   "serviceType": "Customer service AI agent",
+   "url": "https://bigmlabs.com/#products",
+   "description": "An AI assistant that answers customers on phone, WhatsApp, web chat and email from the company's knowledge base, books appointments and hands over to a person when one is needed.",
+   "featureList": [
+    "Answers customers on phone, WhatsApp, web chat and email",
+    "Says only what the company approved",
+    "Books the appointment and sends the confirmation",
+    "Hands over to a person when one is needed"
+   ],
+   "provider": {
+    "@id": "https://bigmlabs.com/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://bigmlabs.com/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is BigM?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Two AI teams. The AI CRM team plans, builds and checks your campaigns. The AI assistant answers your customers on voice, WhatsApp and chat. Your people approve what goes out."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do we start?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "With a 15 minute call. We show you the product working. No slides. If it fits, we run a 30 day pilot on your own data, with read-only access. At the end you get first results and a plan to scale, or a clean stop."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is it for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "CRM and marketing teams that run many campaigns across many brands, and want one a week instead of a couple a month."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which CRM platform does it work with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Works with Braze today. Drafts land in the platform your team already uses. No new tool to learn."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who are your clients?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A global FMCG brand's CRM team runs on it today. We do not name clients without their permission."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it replace our CRM team?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. It does the brief, the build and the check. Your people keep the ideas and the decisions, and they approve every launch."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is this different from the AI built into Braze?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The AI inside Braze drafts and checks a campaign in the tool, for the marketer who asks it. BigM is a team of AI agents that takes the work between your people: it reads every brief, sizes it, checks it against your live journeys, builds the draft and brings your team one decision, for many brands at once. The draft lands in Braze, and your team approves it there."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does the pilot need from us?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Read-only access and 30 days. No messages are sent during the pilot. At the end you get first results and a plan to scale, or a clean stop."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<p class="bar"><a href="#film"><b>NEW</b>The AI CRM team on film: <span>watch 45 seconds &rarr;</span></a></p>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="../assets/logo-on-dark.png" width="321" height="96" alt="BigM home"></a>
+    <nav aria-label="Sections">
+      <a href="#products">Products</a>
+      <a href="#does">How it works</a>
+      <a href="#faq">Questions</a>
+      <a href="#founders">Founders</a>
+    </nav>
+    <a class="btn sm" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Book a call</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="wrap"><div class="in">
+    <!-- HEADLINE: text comes from HEADLINES[OUTCOME_VARIANT]. -->
+    <h1 data-headline>Want a CRM campaign every week?</h1>
+    <!-- PROOF LINE: text comes from PROOF_LINES[PROOF_VARIANT]. -->
+    <p>Get the AI CRM team: AI agents that plan, build and check every campaign, inside the CRM platform you already use. <b data-proof>A global FMCG brand's CRM team runs on it today. Built to run 200 brands from one platform.</b></p>
+    <a class="btn" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Show me in 15 minutes</a>
+    <small>A live call with a co-founder. No slides.</small>
+  </div></div>
+  <figure class="scr"><img src="../assets/hero-poster.webp" width="1920" height="1080" fetchpriority="high" alt="The BigM control room: AI agents at work on CRM campaigns"></figure>
+  <img class="dev" src="../assets/phone-confirm.webp" width="900" height="1482" alt="" aria-hidden="true">
+</section>
+
+<!-- STATS + PROOF STRIP -->
+<section class="stats" aria-label="Key facts">
+  <div class="wrap">
+    <ul class="n">
+      <li><b>1 a week</b><span>Campaigns, up from a couple a month</span></li>
+      <li><b>200</b><span>Brands it is built to run</span></li>
+      <li><b>15 min</b><span>To see it working live</span></li>
+      <li><b>30 days</b><span>Pilot on your own data</span></li>
+    </ul>
+    <ul class="proof">
+      <li>Runs at a global FMCG brand today.</li>
+      <li data-braze>Works with Braze today.</li>
+      <li>Nothing is sent without your yes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FILM CARD -->
+<section class="band" id="film">
+  <div class="wrap">
+    <div class="card">
+      <figure class="film" id="filmBox">
+        <video id="filmLoop" data-loop muted loop playsinline preload="none" poster="../assets/hero-poster.webp" aria-label="The BigM control room, from a recorded run of the product">
+          <source src="../assets/room-loop.mp4" type="video/mp4">
+        </video>
+        <video id="filmVid" playsinline preload="none" poster="../assets/film-poster.webp" aria-label="A recorded run of the BigM AI CRM team, 45 seconds">
+          <source src="../assets/BigM_CRM_team.mp4" type="video/mp4">
+        </video>
+        <button type="button" id="filmPlay" aria-label="Play the film, 45 seconds"><span><svg width="26" height="26" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.4 1.2v9.6L11 6z" fill="currentColor"/></svg></span></button>
+      </figure>
+      <div>
+        <span class="tag">45 seconds</span>
+        <h2>Watch the AI CRM team work</h2>
+        <p>A recorded run of the real product, from brief to approval. Works with the sound off. <a class="il" href="../film/">Watch on its own page</a>.</p>
+        <a class="btn sm" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Then see it live</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TWO PRODUCTS -->
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="hd"><h2><span class="acc">Two</span> AI teams</h2><p>One builds your campaigns. One answers your customers.</p></div>
+    <div class="two">
+      <article class="prod">
+        <span class="tag">Runs today</span>
+        <h3>AI CRM team</h3>
+        <figure><img src="../assets/room.webp" width="2880" height="1620" loading="lazy" decoding="async" alt="The BigM control room screen: AI agents at a table, a workload panel and a status bar reading Replay, Pilot, no messages sent"></figure>
+        <ul class="ticks">
+          <li>Plans, builds and checks every campaign.</li>
+          <li data-outcome>Teams go from a couple of campaigns a month to one a week.</li>
+          <li data-braze>Works with Braze today.</li>
+          <li>Nothing is sent without your team saying yes.</li>
+        </ul>
+        <a class="btn sm" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">See the CRM team live</a>
+        <p class="lk"><a href="../ai-crm-team/">How the AI CRM team works</a></p>
+      </article>
+      <article class="prod">
+        <span class="tag k">Voice &middot; WhatsApp &middot; Chat</span>
+        <h3>AI assistant for your customers</h3>
+        <figure class="lt"><img src="../assets/asst-workspace.webp" width="2012" height="1666" loading="lazy" decoding="async" alt="The assistant workspace: a customer conversation on a phone with a confirmed appointment, next to an inbox of leads"></figure>
+        <ul class="ticks">
+          <li>Answers customers on phone, WhatsApp, web chat and email, from your own knowledge base.</li>
+          <li>Says only what you approved.</li>
+          <li>Books the appointment and sends the confirmation.</li>
+          <li>Hands over to a person when one is needed.</li>
+        </ul>
+        <a class="btn sm" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">See the assistant live</a>
+      </article>
+    </div>
+    <p class="note">Screens show a replay of a recorded run and a demo with sample data. No messages were sent in the recording. Brand and model names are replaced.</p>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="sec cream">
+  <div class="wrap prob">
+    <div>
+      <figure><img src="../assets/wait-still.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="A person at a desk in the control room with the caption 13 wait on you"></figure>
+      <h2>Your team has the ideas. The calendar has two campaigns a month.</h2>
+    </div>
+    <div>
+      <p class="lab">Typical symptoms</p>
+      <ul class="sym">
+        <li>The brief goes back and forth for a week.</li>
+        <li>The build waits for the one person who knows the platform.</li>
+        <li>The check finds a clash with a live journey two days before launch.</li>
+        <li>Every brand wants its own campaign, and there is one team.</li>
+      </ul>
+      <p class="sum"><b>These are not four problems. It is one.</b> The slow part of CRM is not the idea. It is the brief, the build and the check. An AI team does those. Your people decide.</p>
+      <p class="lk l"><a href="../crm-campaign-velocity/">Why CRM campaigns are slow, and how to fix it</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT IT DOES -->
+<section class="sec" id="does">
+  <div class="wrap">
+    <div class="hd"><h2>What the AI CRM team <span class="acc">actually</span> does</h2><p>Four steps. From a recorded run of the product.</p></div>
+    <div class="steps">
+      <article class="step">
+        <figure><video data-loop muted loop playsinline preload="none" poster="../assets/plan-poster.webp" aria-label="AI agents at a table pass a brief between them"><source src="../assets/plan.mp4" type="video/mp4"></video></figure>
+        <span class="tag">Step 1</span>
+        <h3>It plans</h3>
+        <p>Every brief is read, sized and checked against your live journeys.</p>
+      </article>
+      <article class="step">
+        <figure><img src="../assets/card.webp" width="2560" height="1440" loading="lazy" decoding="async" alt="A campaign card from the AI CRM team, showing one step of the build"></figure>
+        <span class="tag">Step 2</span>
+        <h3>It builds</h3>
+        <p>Journey, copy and test, drafted in the CRM platform your team already uses. Braze today.</p>
+      </article>
+      <article class="step">
+        <figure><video data-loop muted loop playsinline preload="none" poster="../assets/check-poster.webp" aria-label="An AI agent checks a draft at its desk"><source src="../assets/check.mp4" type="video/mp4"></video></figure>
+        <span class="tag">Step 3</span>
+        <h3>It checks</h3>
+        <p>A draft that breaks one of your rules is sent back before you ever see it.</p>
+      </article>
+      <article class="step">
+        <figure><video data-loop muted loop playsinline preload="none" poster="../assets/approve-poster.webp" aria-label="A person approves a campaign while three AI agents stand behind"><source src="../assets/approve.mp4" type="video/mp4"></video></figure>
+        <span class="tag k">Step 4</span>
+        <h3>You approve</h3>
+        <p>Open questions reach you as one email. You say yes. Then it ships.</p>
+      </article>
+    </div>
+    <p class="after">Every step is on a card you can open.</p>
+  </div>
+</section>
+
+<!-- OBJECTION -->
+<section class="obj">
+  <div class="wrap">
+    <p class="q">&ldquo;We cannot let AI message our customers&rdquo;</p>
+    <h2>It never sends on its own.</h2>
+    <p>Nothing is sent without a person on your team saying yes. The pilot runs with read-only access and no messages sent.</p>
+    <a class="btn" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Show me in 15 minutes</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec soft" id="faq">
+  <div class="wrap faq">
+    <h2>Questions CRM teams ask</h2>
+    <details open>
+      <summary>What is BigM?</summary>
+      <p>Two AI teams. The AI CRM team plans, builds and checks your campaigns. The AI assistant answers your customers on voice, WhatsApp and chat.</p>
+      <p>Your people approve what goes out.</p>
+    </details>
+    <details>
+      <summary>How do we start?</summary>
+      <p>With a 15 minute call. We show you the product working. No slides.</p>
+      <p>If it fits, we run a <a href="../pilot/">30 day pilot</a> on your own data, with read-only access. At the end you get first results and a plan to scale, or a clean stop.</p>
+    </details>
+    <details>
+      <summary>Who is it for?</summary>
+      <p>CRM and marketing teams that run many campaigns across many brands, and want one a week instead of a couple a month. More on <a href="../multi-brand-crm/">running CRM for many brands</a>.</p>
+    </details>
+    <details>
+      <summary>Which CRM platform does it work with?</summary>
+      <p><span data-braze>Works with Braze today.</span> Drafts land in the platform your team already uses. No new tool to learn. More on <a href="../braze-ai-agents/">AI agents for Braze</a>.</p>
+    </details>
+    <details>
+      <summary>Who are your clients?</summary>
+      <p>A global FMCG brand's CRM team runs on it today. We do not name clients without their permission.</p>
+    </details>
+    <details>
+      <summary>Does it replace our CRM team?</summary>
+      <p>No. It does the brief, the build and the check. Your people keep the ideas and the decisions, and they approve every launch.</p>
+    </details>
+    <details>
+      <summary>How is this different from the AI built into Braze?</summary>
+      <p>The AI inside Braze drafts and checks a campaign in the tool, for the marketer who asks it. BigM is a team of AI agents that takes the work between your people: it reads every brief, sizes it, checks it against your live journeys, builds the draft and brings your team one decision, for many brands at once. The draft lands in Braze, and your team approves it there.</p>
+    </details>
+    <details>
+      <summary>What does the pilot need from us?</summary>
+      <p>Read-only access and 30 days. No messages are sent during the pilot. At the end you get first results and a plan to scale, or a clean stop.</p>
+    </details>
+  </div>
+</section>
+
+<!-- FOUNDERS -->
+<section class="sec fnd" id="founders">
+  <div class="wrap">
+    <div class="hd"><h2>Meet the <span class="acc">co-founders</span></h2><p>The two people who build BigM, and who you talk to.</p></div>
+    <div class="pair">
+      <article>
+        <img src="../assets/founder-oguz.jpg" width="640" height="640" loading="lazy" decoding="async" alt="Portrait of Oguz Kullelioglu, co-founder of BigM">
+        <h3>Oguz Kullelioglu</h3>
+        <span class="tag k">Co-founder</span>
+        <p>Runs the commercial side: every client call and the terms of each engagement.</p>
+        <a data-linkedin href="https://www.linkedin.com/in/oguz-kullelioglu-9135202a4/" rel="noopener">LinkedIn</a>
+      </article>
+      <article>
+        <img src="../assets/founder-umur.jpg" width="640" height="640" loading="lazy" decoding="async" alt="Portrait of Umur Tuner, co-founder of BigM">
+        <h3>Umur Tuner</h3>
+        <span class="tag k">Co-founder</span>
+        <p>Runs product and engineering: he built the BigM engine and its approval workflow.</p>
+        <a data-linkedin-umur href="https://www.linkedin.com/in/umurtuner/" rel="noopener">LinkedIn</a>
+      </article>
+    </div>
+    <blockquote>&ldquo;We show you the product ourselves. Fifteen minutes, live. Ask whatever you want.&rdquo;</blockquote>
+    <p class="since">BigM was founded in January 2026.</p>
+  </div>
+</section>
+
+</main>
+
+<footer id="book">
+  <div class="wrap">
+    <div class="cta">
+      <h2>Ready for a campaign a week?</h2>
+      <p>15 minutes. We show it working live.</p>
+      <a class="btn inv" data-cta href="https://calendar.app.google/5u4VdSN9JeFa3ykJA" rel="noopener">Show me in 15 minutes</a>
+      <small>Or write to <a href="mailto:oguz@bigmlabs.com"><u>oguz@bigmlabs.com</u></a></small>
+    </div>
+    <div class="mid">
+      <img src="../assets/logo-on-dark.png" width="321" height="96" alt="BigM" loading="lazy">
+      <nav aria-label="Footer">
+        <a href="#legal">Legal notice (Impressum)</a>
+        <a href="#privacy">Privacy</a>
+        <a href="mailto:oguz@bigmlabs.com">oguz@bigmlabs.com</a>
+      </nav>
+    </div>
+    <nav class="pages" aria-label="Pages"><a href="../ai-crm-team/">The AI CRM team</a><a href="../braze-ai-agents/">AI agents for Braze</a><a href="../crm-campaign-velocity/">CRM campaign velocity</a><a href="../multi-brand-crm/">Multi-brand CRM</a><a href="../crm-campaign-velocity-calculator/">Velocity calculator</a><a href="../pilot/">The 30 day pilot</a><a href="../film/">Film</a><a href="../about/">About</a></nav>
+    <div class="legal">
+      <div id="legal">
+        <h2>Legal notice (Impressum)</h2>
+        <p>Company information for BigM.</p>
+        <dl>
+          <dt>Company</dt><dd>BIGM INNOVATIVE SOLUTIONS - FZCO, Free zone company with limited liability (FZCO). Brand: BigM, website: bigmlabs.com.</dd>
+          <dt>Address</dt><dd>Premises 92346-001, IFZA Business Park, Building A1, Dubai Digital Park, Dubai Silicon Oasis, PO Box 342001, Dubai, United Arab Emirates.</dd>
+          <dt>Register and licence</dt><dd>Registration and licensing authority: Dubai Integrated Economic Zones Authority, Dubai. Registration number: 85565. Trade licence number: 92346.</dd>
+          <dt>Contact</dt><dd>Email <a href="mailto:oguz@bigmlabs.com"><u>oguz@bigmlabs.com</u></a></dd>
+          <dt>Responsible for content</dt><dd>Hasan Oguz Kullelioglu, address as above.</dd>
+        </dl>
+        <p class="lp">We are not obliged and not willing to take part in dispute-resolution proceedings before a consumer arbitration board.</p>
+        <p class="lp">Liability for content and links: we prepare the content of this site with care but cannot guarantee that it is complete, correct or current at every moment. Linked external sites are the responsibility of their operators. We checked them for legal problems when linking and remove links as soon as we learn of an infringement.</p>
+      </div>
+      <div id="privacy">
+        <h2>Privacy</h2>
+        <p>The controller is BIGM INNOVATIVE SOLUTIONS - FZCO, address as in the legal notice.</p>
+        <p>This website sets no cookies and uses no analytics, trackers, external fonts or third-party scripts. The videos are served from this site.</p>
+        <p>This website is hosted on GitHub Pages, a service of GitHub, Inc., USA. When you open the page, GitHub processes server logs, including your IP address, to deliver the site securely.</p>
+        <p>The booking button opens a Google Calendar appointment page. Google processes what you enter there under its own privacy policy. If you write to us by email, we use your message only to answer you.</p>
+        <p>You can ask what we hold about you, or have it deleted, at <a href="mailto:oguz@bigmlabs.com">oguz@bigmlabs.com</a>.</p>
+      </div>
+    </div>
+    <p class="copy">&copy; 2026 BIGM INNOVATIVE SOLUTIONS - FZCO. BigM is its brand. Braze is a trademark of Braze, Inc. BigM is an independent company and is not affiliated with Braze, Inc.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var d=document, $$=function(s){return [].slice.call(d.querySelectorAll(s))};
+  $$("[data-cta]").forEach(function(a){a.href=BOOKING_URL});
+  $$("[data-linkedin]").forEach(function(a){a.href=LINKEDIN_URL});
+  $$("[data-linkedin-umur]").forEach(function(a){a.href=LINKEDIN_URL_UMUR});
+  $$("[data-headline]").forEach(function(e){e.textContent=HEADLINES[OUTCOME_VARIANT]||HEADLINES.SAFE});
+  $$("[data-proof]").forEach(function(e){e.textContent=PROOF_LINES[PROOF_VARIANT]||PROOF_LINES.SAFE});
+  $$("[data-outcome]").forEach(function(e){e.textContent=OUTCOME_LINES[OUTCOME_VARIANT]||OUTCOME_LINES.SAFE});
+  $$("[data-braze]").forEach(function(e){e.textContent=BRAZE_LINES[BRAZE_VARIANT]||BRAZE_LINES.SAFE});
+  var fb=d.getElementById("filmBox"), fv=d.getElementById("filmVid"), fp=d.getElementById("filmPlay");
+  var loops=$$("video[data-loop]");
+  if(fp) fp.addEventListener("click",function(){ var l=d.getElementById("filmLoop"); if(l) l.pause(); fb.classList.add("playing"); fv.controls=true; fv.play() });
+  /* product loops: play only while on screen, never with reduced motion or ?static=1 */
+  var still=/[?&]static=1/.test(location.search)||(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+  if(!still&&"IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      var v=e.target; if(e.isIntersecting){ if(fb.classList.contains("playing")&&v.id==="filmLoop") return; var p=v.play(); if(p&&p.catch) p.catch(function(){}) } else v.pause();
+    })},{threshold:.35});
+    loops.forEach(function(v){io.observe(v)});
+  }
+})();
+</script>
+</body>
+</html>

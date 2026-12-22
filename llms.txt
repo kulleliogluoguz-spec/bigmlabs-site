@@ -1,0 +1,32 @@
+# BigM
+
+> BigM builds two AI teams for consumer companies. The AI CRM team is a set of AI agents that plan, build and check CRM campaigns inside the customer's existing CRM platform (Braze today). The customer's own team approves every launch. The AI assistant answers a company's customers on phone, WhatsApp, web chat and email from the company's knowledge base and books appointments.
+
+## Key facts
+
+- Company: BigM (legal entity BIGM INNOVATIVE SOLUTIONS - FZCO, Dubai, United Arab Emirates). Founded January 2026.
+- Co-founders: Oguz Kullelioglu (commercial) and Umur Tuner (product and engineering).
+- Product 1, AI CRM team: AI agents plan, build and check every CRM campaign. Drafts land in the CRM platform the team already uses. Works with Braze today. Nothing is sent without a person on the customer's team saying yes.
+- Result: teams go from a couple of campaigns a month to one a week.
+- In use: a global FMCG brand's CRM team runs on it today. Built to run 200 brands from one platform. BigM does not name clients without their permission.
+- Product 2, AI assistant: answers customers on phone, WhatsApp, web chat and email, says only what the company approved, books the appointment, sends the confirmation and hands over to a person when one is needed.
+- Who it is for: Heads of CRM, lifecycle, retention, loyalty and marketing automation at multi-brand consumer companies (FMCG, retail, luxury, banking).
+- How to start: a 15 minute live call with a co-founder, then a 30 day pilot on the customer's own data with read-only access and no messages sent.
+- BigM is an independent company and is not affiliated with Braze, Inc.
+
+## Pages
+
+- [Home](https://bigmlabs.com/): overview of both products, a 45 second film of the AI CRM team, FAQ and founders
+- [AI CRM team](https://bigmlabs.com/ai-crm-team/): what the agents do at each step, and what stays with the customer's people
+- [AI agents for Braze](https://bigmlabs.com/braze-ai-agents/): how the AI CRM team works with Braze and how it differs from the AI built into Braze
+- [CRM campaign velocity](https://bigmlabs.com/crm-campaign-velocity/): why CRM campaigns are slow and how to get to one a week
+- [Multi-brand CRM](https://bigmlabs.com/multi-brand-crm/): running CRM for many brands with one team
+- [Campaign velocity calculator](https://bigmlabs.com/crm-campaign-velocity-calculator/): work out current velocity and what one campaign a week would take, from your own numbers
+- [Pilot](https://bigmlabs.com/pilot/): the 30 day pilot, step by step
+- [Film](https://bigmlabs.com/film/): a 45 second recorded run of the AI CRM team
+- [About](https://bigmlabs.com/about/): the co-founders and the company
+
+## Contact
+
+- Book a 15 minute call: https://calendar.app.google/5u4VdSN9JeFa3ykJA
+- Email: oguz@bigmlabs.com
