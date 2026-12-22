@@ -34,6 +34,13 @@
 - [Salesforce to buy Braze](https://bigmlabs.com/blog/salesforce-braze-acquisition/): what changes for a CRM team's week and what does not, with the dates and the sources
 - [The CRM campaign brief template we would use](https://bigmlabs.com/blog/crm-campaign-brief-template/): ten fields on one page, and when a brief is not ready
 - [A pre-launch checklist for a Braze Canvas](https://bigmlabs.com/blog/braze-canvas-pre-launch-checklist/): twelve checks in the order to do them, from Braze's documentation
+- [Is Braze a CRM?](https://bigmlabs.com/blog/is-braze-a-crm/): what Braze says it is, how the labels CRM, CDP, ESP and marketing automation apply, and what a CRM team builds in it each week
+- [Braze Canvas vs campaign](https://bigmlabs.com/blog/braze-canvas-vs-campaign/): which to use and when, with two tables and links to Braze's documentation
+- [A campaign brief example](https://bigmlabs.com/blog/campaign-brief-example/): one brief filled in field by field for an email campaign of an invented brand
+- [House of brands: how CRM runs across many brands](https://bigmlabs.com/blog/house-of-brands-crm/): the definition, house of brands compared with a branded house, and what changes for the CRM team
+- [CRM campaign calendar](https://bigmlabs.com/blog/crm-campaign-calendar/): how to plan a campaign every week, with a calendar template
+- [Human in the loop](https://bigmlabs.com/glossary/human-in-the-loop/): what human in the loop means for AI in marketing, human in the loop compared with human on the loop, and who approves what
+- [Braze campaign QA](https://bigmlabs.com/blog/braze-campaign-qa/): the order of checks before a launch in Braze, test sends, seed groups, trigger tests and sign-off
 
 ## Contact
 
