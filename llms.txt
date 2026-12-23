@@ -16,14 +16,14 @@
 
 ## Pages
 
-- [Home](https://bigmlabs.com/): overview of both products, a 45 second film of the AI CRM team, FAQ and founders
+- [Home](https://bigmlabs.com/): overview of both products, a 31 second film about the AI CRM team, FAQ and founders
 - [AI CRM team](https://bigmlabs.com/ai-crm-team/): what the agents do at each step, and what stays with the customer's people
 - [AI agents for Braze](https://bigmlabs.com/braze-ai-agents/): how the AI CRM team works with Braze and how it differs from the AI built into Braze
 - [CRM campaign velocity](https://bigmlabs.com/crm-campaign-velocity/): why CRM campaigns are slow and how to get to one a week
 - [Multi-brand CRM](https://bigmlabs.com/multi-brand-crm/): running CRM for many brands with one team
 - [Campaign velocity calculator](https://bigmlabs.com/crm-campaign-velocity-calculator/): work out current velocity and what one campaign a week would take, from your own numbers
 - [Pilot](https://bigmlabs.com/pilot/): the 30 day pilot, step by step
-- [Film](https://bigmlabs.com/film/): a 45 second recorded run of the AI CRM team
+- [Film](https://bigmlabs.com/film/): a 31 second film about the AI CRM team: AI agents plan, build and check every campaign, and your people approve. It does not show the product
 - [About](https://bigmlabs.com/about/): the co-founders and the company
 - [AI assistant](https://bigmlabs.com/ai-assistant/): the second product, an AI assistant that answers a company's customers on phone, WhatsApp, web chat and email
 - [AI receptionist](https://bigmlabs.com/ai-receptionist/): the AI assistant for a business with a front desk: what it does, how it works, how it compares with a human receptionist, and how the price is given
